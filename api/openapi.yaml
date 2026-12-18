@@ -42,8 +42,8 @@ info:
 
     Use a sandbox for several commands sharing state; use a task for throughput.
   license:
-    name: MIT
-    url: https://opensource.org/licenses/MIT
+    name: Apache-2.0
+    url: https://www.apache.org/licenses/LICENSE-2.0
 
 servers:
   - url: http://127.0.0.1:8080/v1
